@@ -1,0 +1,29 @@
+MOROCCO MOBILITY SIMULATOR
+=========================
+
+This ZIP contains the project files extracted from the supplied project specification.
+
+START (Windows PowerShell)
+1. Install Docker Desktop and start it.
+2. Open PowerShell in this folder.
+3. Copy-Item .env.example .env
+4. Generate a secret:
+   python -c "import secrets; print(secrets.token_urlsafe(48))"
+   Paste the generated value into SECRET_KEY in .env.
+5. Set POSTGRES_PASSWORD in .env (letters and digits only).
+6. Run:
+   docker compose up --build -d
+7. Open:
+   Web app: http://localhost:8080
+   API docs: http://localhost:8000/docs
+
+TESTS / LOCAL DEVELOPMENT
+See README.md and docs/TESTING.md.
+
+IMPORTANT
+- The original supplied project text explicitly stated that tests, npm build and Docker
+  had not been executed. This ZIP is assembled from that source and is not represented
+  as fully tested.
+- City fleet values are demo placeholders; population values are estimates.
+- Do not use the simulator as an official forecast.
+- Never commit .env or real credentials.
